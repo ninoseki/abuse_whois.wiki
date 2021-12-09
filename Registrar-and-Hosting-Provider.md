@@ -2,7 +2,7 @@
 
 `registrar` and `hostingProvider` are distinguished based on whois. 
 
-In general, an abuse contact in a whois response is distinguished as an abuse contact. But that behavior can be overridden by a rule like the following:
+In general, an abuse contact in a whois response is used. But that behavior can be overridden by a rule like the following:
 
 ```
 contact:
