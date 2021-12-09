@@ -16,7 +16,7 @@ This rule suggests to use `https://www.cloudflare.com/abuse/form` to report if a
 
 ## Rules
 
-`abuse_whois` has the following static rules:
+`abuse_whois` has the following rules:
 
 - Registrar.eu (https://abuse.registrar.eu)
 - Orange (abuse-dept@orangewebsite.com)
