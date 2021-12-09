@@ -1,8 +1,8 @@
 ## How it works
 
-`registrar` and `hostingProvider` are distinguished based on whois. 
+`registrar` and `hostingProvider` are distinguished based on `whois`. 
 
-In general, an abuse contact in a whois response is used. But that behavior can be overridden by a rule like the following:
+In general, `abuse_whois` uses an abuse contact in a whois response. But that behavior can be overridden by a rule like the following:
 
 ```
 contact:
