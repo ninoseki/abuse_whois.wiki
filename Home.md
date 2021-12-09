@@ -1,1 +1,2 @@
-Welcome to the abuse_whois wiki!
+- [Registrar and Hosting Provider](https://github.com/ninoseki/abuse_whois/wiki/Registrar-and-Hosting-Provider)
+- [Shared Hosting Provider](https://github.com/ninoseki/abuse_whois/wiki/Shared-Hosting)
