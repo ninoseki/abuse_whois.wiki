@@ -1,4 +1,4 @@
-# How It Works
+## How It Works
 
 `sharedHosting` contains a contact address of a shared hosting service (e.g. blog, etc.).
 
@@ -41,6 +41,6 @@ It is applied if an address ends with `blogger.com` or `blogspot.com`.
 - ChangeIP (https://www.changeip.com/contact-us.php)
 - Google Sites (https://support.google.com/docs/answer/2463296?hl=en-GB#zippy=%2Cgoogle-sites)
 
-# How To Add A Rule
+## How To Add A Rule
 
 Create a rule (YAML file) like the above and put that to `./abuse_whois/matchers/shared_hosting/rules`.
