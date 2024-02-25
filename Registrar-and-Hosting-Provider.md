@@ -1,4 +1,4 @@
-## How it works
+## How It Works
 
 `registrar` and `hostingProvider` are distinguished based on `whois`. 
 
@@ -29,7 +29,3 @@ This rule suggests to use `https://www.cloudflare.com/abuse/form` to report if a
 - GoDaddy (https://supportcenter.godaddy.com/AbuseReport)
 - Hostinger (abuse@hostinger.com)
 - DigitalOcean (https://www.digitalocean.com/company/contact/#abuse)
-
-## How to write a rule
-
-Create a rule (YAML file) like the above and put that to `./abuse_whois/matchers/whois/rules`.
